@@ -1,7 +1,8 @@
-# Distill - Public Showcase
+# Distill: showcase
 
-Single-page portfolio showcase for **Distill**, an in-house Mac prototype where separate AI models plan, build, challenge, and verify work before anything is signed off.
+A one-page showcase of the newest version of **Distill**, a Mac prototype where one AI model builds a report and a second model checks it. [View the page](https://matthewluellen-crypto.github.io/distill01/).
 
-- Public show only - not released as a download.
-- No application source code, no secrets, no personal data.
-- Nothing in AI is 100% accurate; same-model checks are labeled honestly and never treated as independent verification.
+- The version shown here is still in progress, and its code is not public yet.
+- An earlier, Claude-only version is public: [distill](https://github.com/matthewluellen-crypto/distill).
+- When the same model builds and checks, the app labels it a same-model check, not an independent one.
+- AI checks miss things. Compare key figures with your original file.
